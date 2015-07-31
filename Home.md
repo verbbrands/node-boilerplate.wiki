@@ -4,6 +4,11 @@ Once you have cloned the repo and have node installed, you can start the project
 
 This will launch the node project and will show up at http://localhost:3000
 
+The boilerplate uses express and handlebars template engine.  For more information on how these work, you can view their documentation here:
+
+ - http://expressjs.com/
+ - http://handlebarsjs.com/
+
 Nice one. 
 
 Joe
